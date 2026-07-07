@@ -1,9 +1,11 @@
 # Power BI Schulung – Inhaltsangabe
 
-**Von den Rohdaten zum fertigen Datenmodell**
+**Von den Rohdaten zum fertigen Datenmodell – und darüber hinaus**
 
-Themenschwerpunkte: Daten einlesen · Daten transformieren · Datenmodell erstellen
-Die Schulung endet dort, wo ein belastbares Datenmodell steht und die Dashboard-Erstellung beginnen würde.
+**Teil 1** (Kap. 0–4): Daten einlesen · Daten transformieren · Datenmodell erstellen –
+bis zum belastbaren Modell.
+**Teil 2** (Kap. 5–7): Visualisierung · Machine Learning & KI · Copilot – vom Modell zur
+Auswertung, Vorhersage und KI-gestützten Analyse.
 
 ---
 
@@ -190,8 +192,74 @@ Die Schulung endet dort, wo ein belastbares Datenmodell steht und die Dashboard-
   - Markierte Datumstabelle vorhanden
   - Kern-Measures definiert und getestet
   - Technische Spalten ausgeblendet, sprechende Namen vergeben
-- Ausblick: Was käme als Nächstes? (Berichte, Visuals, Dashboards) – **nicht mehr Teil dieser Schulung**
+- Ausblick: Was als Nächstes kommt (Berichte, Visuals, Dashboards) – **Thema der nächsten Teile der Schulung**
 
 ---
 
-*Ende der Inhaltsangabe – die Erstellung von Dashboards/Berichten ist bewusst nicht enthalten.*
+# Teil 2 – Von Modell zu Auswertung, Vorhersage und KI
+
+## 5. Visualisierung
+
+### 5.1 Vom Modell zum Bild
+- Grundrezept: Dimension → Achse/Legende, Measure → Werte
+- Die in Teil 1 gebauten Measures (`Umsatz`, `Deckungsbeitrag`, Plan-Ist) werden zur Anzeige gebracht
+
+### 5.2 Skalenniveaus von Variablen
+- **Nominal** (Kategorien ohne Reihenfolge: Land, Kunde, Region)
+- **Ordinal** (geordnete Kategorien ohne festen Abstand: Preisklasse, Monat)
+- **Metrisch** (echte Zahlen, rechenbar: Menge, Umsatz)
+- Weitere Abstufungen (Intervall/Verhältnis, diskret/stetig) – erst in fortgeschrittenen Szenarien nötig
+- Zusammenhang: Skalenniveau bestimmt den Diagrammtyp
+
+### 5.3 Tabellen und Diagramme
+- **Univariate** Statistiken (eine Variable: KPI-Karte, Histogramm)
+- **Bivariate** Statistiken (zwei Variablen: Balken, Linie, Streudiagramm)
+- **Multivariate** Statistiken (drei und mehr: gestapelte Balken, Matrix, kleine Vielfache)
+
+### 5.4 Best Practices & Styleguide
+- Beginne mit einer Tabelle und **einer** Metrik
+- Füge dann weitere Variablen hinzu
+- Denke dann an weitere Dimension Tables (ggf. Beziehungen im Modell ergänzen)
+- **Weniger ist mehr** – einfache, gut lesbare Dashboards; Diagrammtyp nach Zweck; sparsame Farbe
+
+---
+
+## 6. Machine Learning und Künstliche Intelligenz
+
+### 6.1 Einordnung
+- Die vier Reifegrade: deskriptiv → diagnostisch → prädiktiv → präskriptiv
+- KI ergänzt das Modell, ersetzt es nicht
+
+### 6.2 Arten von Modellen
+- Viele Modelle, angefangen bei der **linearen Regression**
+- **Supervised Learning** (mit Label: Regression, Klassifikation)
+- **Unsupervised Learning** (ohne Label: Clustering, Anomalieerkennung)
+- **Generative KI** (neue Inhalte: Text, Code, Bild)
+
+### 6.3 Wo in Power BI findet man ML und KI?
+- In **Power Query** (Spalte aus Beispielen, Cognitive Services, R/Python)
+- In der **Berichtsansicht** (Schlüsseleinflussfaktoren, Zerlegungsbaum, Q&A, Smart Narrative, Prognose, Anomalieerkennung, Clustering)
+- Im **Service/Azure** (AutoML in Dataflows, Azure ML)
+
+---
+
+## 7. Copilot und Arbeiten in der Datenanalyse
+
+### 7.1 LLMs, Agenten und Agentenworkflows
+- Unterschied der Begriffe: LLM redet, Agent handelt, Workflow organisiert
+
+### 7.2 Kontext und LLMs
+- Ein Agent braucht Kontext:
+  - **System Prompt**, **Developer Prompt**, **User Prompt**
+  - **Function Calling** (Werkzeuge nutzen)
+  - **RAG** (relevante Daten dazuladen)
+
+### 7.3 Copilot in der Praxis
+- Copilot in **M365** (Word, Outlook, Teams, PowerPoint)
+- Copilot in **Excel** (Formeln, Analyse, Muster)
+- Copilot in **Power BI** (Bericht entwerfen, DAX per Sprache, Zusammenfassung, Q&A)
+- Voraussetzung guter Ergebnisse: ein sauber benanntes Modell (Rückgriff auf Teil 1)
+
+---
+
+*Ende Teil 2. Die Erstellung produktiver Dashboards, Verteilung im Service und Aufbau-DAX vertiefen spätere Teile der Schulung.*

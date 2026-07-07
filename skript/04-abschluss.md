@@ -1,8 +1,8 @@
 # Kapitel 4 – Abschluss: Das fertige Datenmodell
 
-> Wir sind am Ziel der Schulung: Ein sauberes, dokumentiertes Datenmodell steht.
-> Ab hier würde die **Berichts-/Dashboard-Erstellung** beginnen – die ist **bewusst
-> nicht** mehr Teil dieser Schulung.
+> Wir sind am Ziel von Teil 1: Ein sauberes, dokumentiertes Datenmodell steht.
+> Ab hier geht es in **Teil 2 (ab Kapitel 5)** mit **Visualisierung, Machine Learning &
+> KI und Copilot** weiter – alles baut auf genau diesem Modell auf.
 
 ---
 
@@ -52,9 +52,9 @@ Erst wenn alles ✅ ist, ist das Modell übergabereif:
 
 ---
 
-## 4.3 Ausblick: Was käme als Nächstes?
+## 4.3 Ausblick: Was als Nächstes kommt
 
-*(Nicht mehr Teil dieser Schulung – nur zur Einordnung.)*
+*(Themen der nächsten Teile der Schulung.)*
 
 - **Visuals & Berichte:** Diagramme, Matrizen, KPI-Karten auf Basis der Measures.
 - **Interaktivität:** Slicer, Drillthrough, Tooltips, Lesezeichen.
@@ -69,10 +69,18 @@ Erst wenn alles ✅ ist, ist das Modell übergabereif:
 
 ## 4.4 Wo finde ich was? (Skript-Navigation)
 
+**Teil 1 – Vom Rohdatensatz zum Modell**
 - `skript/00-einfuehrung-und-datensaetze.md` – Grundlagen, beide Datensätze
 - `skript/01-daten-einlesen.md` – Quellen, „Aus Ordner", Gebietsschema
 - `skript/02-daten-transformieren.md` – Power Query, Unpivot, Merge, Folding
 - `skript/03-datenmodell.md` – Sternschema, Beziehungen, Kalender, kurzer DAX-Teil
 - `skript/04-abschluss.md` – dieses Kapitel
+
+**Teil 2 – Vom Modell zur Auswertung, Vorhersage und KI**
+- `skript/05-visualisierung.md` – Skalenniveaus, uni-/bi-/multivariat, Diagrammwahl, Styleguide
+- `skript/06-machine-learning-und-ki.md` – Modelltypen, KI-Funktionen in Power BI
+- `skript/07-copilot-und-datenanalyse.md` – LLM/Agent/Workflow, Kontext, Copilot
+
+**Anhang**
 - `skript/99-loesungen-buerotech.md` – ausgearbeitete Lösungen der Übungen
 - `daten/velora/` – Demo-Daten · `daten/buerotech/` – Übungsdaten

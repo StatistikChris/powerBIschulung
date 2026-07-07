@@ -1,0 +1,50 @@
+Kapitel 05: Visualisierung
+
+- Skalenniveaus von Variablen 
+    - nominal
+    - ordinal
+    - metrisch
+    - weitere Abstufungen gibt es, allerdings erst in fortgeschrittenen Szenarien notwendig
+
+- Tabellen und Diagramme
+    - univariate Statistiken
+    - bivariate Statistiken
+    - multivariate Statistiken
+
+- Best practices
+    - beginne mit einer Tabelle und einer Metrik
+    - füge dann weitere Variablen hinzu
+    - mache dir dann Gedanken um weitere Dimension Tables (füge ggf. Beziehungen im Datenmodell hinzu)
+    - Weniger ist mehr! Styleguide: Einfache und gut lesbare Dashboards
+
+
+
+Kapitel 06: Maschine Learning und Künstliche Intelligenz
+
+- Es gibt viele verschiedene Modelle, angefangen bei linearer Regression.
+- supervised Learning
+- unsivpervised Learning
+- Generative KI 
+
+Wo in Power BI findet man ML und KI? 
+
+
+Kapitel 07: Copilot und Arbeiten in der Datenanalyse
+
+- LLMs, Agenten und Agentenworkflows
+    - Wo ist der Unterschied zwischen diesen Begriffen?
+
+- Kontext und LLMs
+    - Ein Agent brauch Kontext
+        - System Prompt
+        - Developer Prompt
+        - User Prompt
+        - Function Calling
+        - RAG
+
+
+- Copilot in M365
+- Copilot in Excel
+- Copilot in Power BI
+
+

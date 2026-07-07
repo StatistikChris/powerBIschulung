@@ -41,8 +41,8 @@ Drei Bausteine, die wir brauchen:
    (bereinigen), **L**aden. Hier passiert die ganze Datenaufbereitung.
 2. **Datenmodell** – der „Maschinenraum": Tabellen, Beziehungen, Kennzahlen.
    Hier wird gespeichert und gerechnet.
-3. **Berichtsansicht** – die Visualisierung (Diagramme, Dashboards). **Dort hört
-   diese Schulung bewusst auf.**
+3. **Berichtsansicht** – die Visualisierung (Diagramme, Dashboards). **Das ist Thema
+   eines späteren Teils der Schulung** – dieser Teil führt bis zum fertigen Modell.
 
 > 💡 **Merksatz:** *Power Query putzt die Daten, das Datenmodell ordnet sie,
 > der Bericht zeigt sie. Wir kümmern uns um Putzen und Ordnen.*
@@ -81,8 +81,8 @@ In dieser Schulung verbringen wir ~80 % der Zeit in **M / Power Query** und im
    ─────────  →   ───────────   →    ───────────   →    ───────
    Excel/CSV      einlesen           Tabellen           Visuals
    Datenbank      bereinigen         Beziehungen        Dashboards
-   Ordner         zusammenführen     Kennzahlen (DAX)   (NICHT Teil
-                                     Kalendertabelle     dieser Schulung)
+   Ordner         zusammenführen     Kennzahlen (DAX)   (späterer Teil
+                                     Kalendertabelle     der Schulung)
 ```
 
 > 💡 **Merksatz:** *Erst sauber einlesen, dann transformieren, dann modellieren –
